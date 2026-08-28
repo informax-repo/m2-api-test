@@ -5,7 +5,7 @@ A JavaScript Express v5 starter template with sensible defaults. For a TypeScrip
 How to use this template:
 
 ```sh
-pnpm dlx create-express-api@latest --directory my-api-name
+npx create-express-api@latest --directory my-api-name
 ```
 
 Includes API Server utilities:
@@ -31,23 +31,23 @@ Development utilities:
 ## Setup
 
 ```
-pnpm install
+npm install
 ```
 
 ## Lint
 
 ```
-pnpm run lint
+npm run lint
 ```
 
 ## Test
 
 ```
-pnpm test
+npm test
 ```
 
 ## Development
 
 ```
-pnpm run dev
+npm run dev
 ```
